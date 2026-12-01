@@ -6,6 +6,10 @@ Include a link to your pull request.
 When adding a new banner to gov.uk page, release a minor version.
 For typos, release a patch version.
 
+# 2.1.0
+
+* Update to govuk_publishing_components 72.0.0 [PR #396](https://github.com/alphagov/govuk_web_banners/pull/396)
+
 # 2.0.0
 
 * BREAKING: Read emergency banner from configuration file PNP-10291 [PR #359](https://github.com/alphagov/govuk_web_banners/pull/359)
