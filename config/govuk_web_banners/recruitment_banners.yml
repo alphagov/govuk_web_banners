@@ -333,3 +333,16 @@ banners:
       - /pay-paye-tax/check-payment-received
     start_date: 2026/11/10
     end_date: 2027/02/04
+  - name: HMRC banner - Self assessment partnerships
+    suggestion_text: "Help improve GOV.UK"
+    suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
+    survey_url: https://survey.take-part-in-research.service.gov.uk/jfe/form/SV_74GjifgnGv6GsMC?Source=BannerList_GDS_Partnership4_TAD
+    page_paths:
+      - /government/publications/self-assessment-partnership-short-sa104s
+      - /guidance/help-with-partnerships-on-your-self-assessment-tax-return
+      - /guidance/changes-to-reporting-income-from-self-employment-and-partnerships
+      - /guidance/provide-or-update-your-partnership-details-for-vat
+      - /guidance/register-a-partner-for-self-assessment-if-theyre-not-an-individual
+      - /guidance/register-a-partner-for-self-assessment-and-class-2-national-insurance
+    start_date: 2026/12/10
+    end_date: 2027/02/04
