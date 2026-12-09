@@ -1,40 +1,4 @@
 banners:
-  - name: (URB-49) HMRC banner - Partnership Registration 2026/10/02
-    suggestion_text: "Help improve GOV.UK"
-    suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
-    survey_url: https://survey.take-part-in-research.service.gov.uk/jfe/form/SV_74GjifgnGv6GsMC?Source=BannerList_HMRC_Partnership_Registration_TAD
-    page_paths:
-      - /set-up-business-partnership
-      - /set-up-business-partnership/register-partnership-with-hmrc
-    start_date: 2026/10/02
-    end_date: 2026/11/27
-  - name: (URB-49) HMRC banner - Partnership Ending 2026/10/02
-    suggestion_text: "Help improve GOV.UK"
-    suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
-    survey_url: https://survey.take-part-in-research.service.gov.uk/jfe/form/SV_74GjifgnGv6GsMC?Source=BannerList_HMRC_Partnership-ending_TAD
-    page_paths:
-      - /tell-hmrc-changed-business-details
-      - /stop-being-self-employed
-      - /hmrc-internal-manuals/partnership-manual/pm134200
-      - /government/publications/how-to-wind-up-an-insolvent-partnership/how-to-wind-up-an-insolvent-partnership
-      - /selling-your-business-your-responsibilities/business-partnership
-    start_date: 2026/10/02
-    end_date: 2026/11/27
-  - name: (URB-50) HMRC banner
-    suggestion_text: "Help improve GOV.UK"
-    suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
-    survey_url: https://survey.take-part-in-research.service.gov.uk/jfe/form/SV_74GjifgnGv6GsMC?Source=BannerList_HMRC_Get_Help_HMRC_Extra_Support
-    page_paths:
-      # Frontend
-      - /get-help-hmrc-extra-support
-      - /get-help-hmrc-extra-support/cannot-use-telephone-different-way-to-contact
-      - /get-help-hmrc-extra-support/if-you-need-information-in-a-different-format
-      - /get-help-hmrc-extra-support/if-you-need-help-filling-in-forms
-      - /get-help-hmrc-extra-support/if-you-need-more-time-because-of-your-circumstances
-      - /get-help-hmrc-extra-support/information-in-another-language
-      - /get-help-hmrc-extra-support/if-you-need-someone-to-talk-to-hmrc-for-you
-    start_date: 2026/10/09
-    end_date: 2026/12/04
   - name: (URB-51) HMRC banner - Running Payroll
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -77,7 +41,7 @@ banners:
     page_paths:
       - /how-vat-works/vat-schemes
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Sending a VAT Return
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -85,7 +49,7 @@ banners:
     page_paths:
       - /submit-vat-return
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Pay Your VAT bill
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -93,7 +57,7 @@ banners:
     page_paths:
       - /pay-vat
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - PAYE and payroll for employers
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -101,7 +65,7 @@ banners:
     page_paths:
       - /paye-for-employers
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Basic PAYE Tools guidance for employers
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -109,7 +73,7 @@ banners:
     page_paths:
       - /government/collections/guidance-for-employers-on-using-basic-paye-tools-bpt
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Fix problems with running payroll
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -117,7 +81,7 @@ banners:
     page_paths:
       - /payroll-errors
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Company expenses you can deduct before paying Corporation Tax
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -125,7 +89,7 @@ banners:
     page_paths:
       - /guidance/company-expenses-you-can-deduct-before-paying-corporation-tax
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Pay your Corporation Tax bill
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -133,7 +97,7 @@ banners:
     page_paths:
       - /pay-corporation-tax
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Tell HMRC your company is dormant for Corporation Tax
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -141,7 +105,7 @@ banners:
     page_paths:
       - /tell-hmrc-your-company-is-dormant-for-corporation-tax
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Dormant companies and associations
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -149,7 +113,7 @@ banners:
     page_paths:
       - /dormant-company
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Sign in to your HMRC business tax account
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -157,7 +121,7 @@ banners:
     page_paths:
       - /guidance/sign-in-to-your-hmrc-business-tax-account
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Tax agent toolkits
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -165,7 +129,7 @@ banners:
     page_paths:
       - /government/collections/tax-agents-toolkits
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Disagree with a tax decision or penalty
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -174,7 +138,7 @@ banners:
       - /tax-appeals
       - /guidance/how-to-get-a-review-of-an-hmrc-decision
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Use alternative dispute resolution to settle a tax dispute
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -182,7 +146,7 @@ banners:
     page_paths:
       - /guidance/tax-disputes-alternative-dispute-resolution-adr
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - If you cannot pay your tax bill on time
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -190,7 +154,7 @@ banners:
     page_paths:
       - /difficulties-paying-hmrc
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Check if you need to tell HMRC about your income from online platforms
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -198,7 +162,7 @@ banners:
     page_paths:
       - /guidance/check-if-you-need-to-tell-hmrc-about-your-income-from-online-platforms
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Tax treaties
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -206,7 +170,7 @@ banners:
     page_paths:
       - /government/collections/tax-treaties
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Check how to register for Self Assessment
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -214,7 +178,7 @@ banners:
     page_paths:
       - /register-for-self-assessment
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Self employment detailed information
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -222,7 +186,7 @@ banners:
     page_paths:
       - /government/collections/self-employment-detailed-information
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Self Assessment tax returns
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -230,7 +194,7 @@ banners:
     page_paths:
       - /self-assessment-tax-returns
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Working for yourself
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -238,7 +202,7 @@ banners:
     page_paths:
       - /working-for-yourself
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Check how to register for Self Assessment
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -246,7 +210,7 @@ banners:
     page_paths:
       - /government/publications/self-assessment-register-for-self-assessment-and-get-a-tax-return-sa1
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - File your Self Assessment tax return online
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -254,7 +218,7 @@ banners:
     page_paths:
       - /log-in-file-self-assessment-tax-return
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Paying Corporation Tax if you’re a non resident company landlord
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -262,7 +226,7 @@ banners:
     page_paths:
       - /guidance/paying-corporation-tax-if-youre-a-non-resident-company-landlord
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Agents Self Assessment and PAYE letter headings
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -270,7 +234,7 @@ banners:
     page_paths:
       - /guidance/agents-self-assessment-and-paye-letter-headings
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - What to do if your tax agent business is changing
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -278,7 +242,7 @@ banners:
     page_paths:
       - /guidance/what-to-do-if-your-tax-agent-business-is-changing
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Agent Dedicated Line PAYE SA for individuals
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -286,7 +250,7 @@ banners:
     page_paths:
       - /find-hmrc-contacts/agent-dedicated-line-self-assessment-or-paye-for-individuals
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Work out your rental income
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -294,7 +258,7 @@ banners:
     page_paths:
       - /guidance/income-tax-when-you-rent-out-a-property-working-out-your-rental-income
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Pay employers PAYE
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -302,7 +266,7 @@ banners:
     page_paths:
       - /pay-paye-tax
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Pay a Construction Industry Scheme late filing penalty
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -310,7 +274,7 @@ banners:
     page_paths:
       - /pay-construction-industry-scheme-cis-late-filing-penalty
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Register a partnership for Self Assessment
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -318,7 +282,7 @@ banners:
     page_paths:
       - /guidance/register-a-partnership-for-self-assessment
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - SA Partnership Tax Return SA800
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -326,7 +290,7 @@ banners:
     page_paths:
       - /government/publications/self-assessment-partnership-tax-return-sa800
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Register for VAT
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -334,7 +298,7 @@ banners:
     page_paths:
       - /register-for-vat
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Tax overpayments and underpayments
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -342,7 +306,7 @@ banners:
     page_paths:
       - /tax-overpayments-and-underpayments
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - PAYE Online for employers
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -350,7 +314,7 @@ banners:
     page_paths:
       - /paye-online
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
   - name: HMRC banner - Avoid and report internet scams and phishing
     suggestion_text: "Help improve GOV.UK"
     suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
@@ -358,4 +322,27 @@ banners:
     page_paths:
       - /report-suspicious-emails-websites-phishing
     start_date: 2026/10/19
-    end_date: 2026/12/14
+    end_date: 2027/02/25
+  - name: HMRC banner - Pay employers' PAYE
+    suggestion_text: "Help improve GOV.UK"
+    suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
+    survey_url: https://survey.take-part-in-research.service.gov.uk/jfe/form/SV_74GjifgnGv6GsMC?Source=BannerList_GDS_Employers4-TAD
+    page_paths:
+      - /pay-paye-tax/direct-debit
+      - /pay-paye-tax/pay-using-another-payment-method
+      - /pay-paye-tax/check-payment-received
+    start_date: 2026/11/10
+    end_date: 2027/02/04
+  - name: HMRC banner - Self assessment partnerships
+    suggestion_text: "Help improve GOV.UK"
+    suggestion_link_text: "Sign up to take part in user research (opens in a new tab)"
+    survey_url: https://survey.take-part-in-research.service.gov.uk/jfe/form/SV_74GjifgnGv6GsMC?Source=BannerList_GDS_Partnership4_TAD
+    page_paths:
+      - /government/publications/self-assessment-partnership-short-sa104s
+      - /guidance/help-with-partnerships-on-your-self-assessment-tax-return
+      - /guidance/changes-to-reporting-income-from-self-employment-and-partnerships
+      - /guidance/provide-or-update-your-partnership-details-for-vat
+      - /guidance/register-a-partner-for-self-assessment-if-theyre-not-an-individual
+      - /guidance/register-a-partner-for-self-assessment-and-class-2-national-insurance
+    start_date: 2026/12/10
+    end_date: 2027/02/04

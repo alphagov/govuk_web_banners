@@ -6,6 +6,10 @@ Include a link to your pull request.
 When adding a new banner to gov.uk page, release a minor version.
 For typos, release a patch version.
 
+# 2.2.0
+
+* Add configuration for HMRC banners 2026/12/10 URB 54 and URB 55 [PR #407](https://github.com/alphagov/govuk_web_banners/pull/407)
+
 # 2.1.0
 
 * Update to govuk_publishing_components 72.0.0 [PR #396](https://github.com/alphagov/govuk_web_banners/pull/396)
